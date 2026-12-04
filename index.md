@@ -10,8 +10,9 @@ Each release is one deploy of OmegaHive to staging: the hive and the UI at the v
 
 ## Releases
 
-1. [Omega staging release pr-104, 3 December 2026](releases/2026-12-03-pr-104-staging.html): simple mode from sign-in through set-up to Omega Home; Ask continues stopped requests; person reset removes the words everywhere.
-2. [Omega staging release pr-102, 30 November 2026](releases/2026-11-30-pr-102-staging.html): Ask says why Studio cannot take a request; Research uses the local date; Omega Home keeps a person's role and answer style.
-3. [Omega staging release pr-101, 29 November 2026](releases/2026-11-29-pr-101-staging.html): Omega Home sets up a person's swarms and confirms priced tasks; a person's own plans by day; a mind shows things on the person's screen.
-4. [Omega staging release pr-100, 27 November 2026](releases/2026-11-27-staging.html): connector secrets sealed per person, with the key on the host; apps turned on and off by swarm owners.
-5. [Omega staging release pr-98, 26 November 2026](releases/2026-11-26-staging.html): first release of the separate UI service; simple and Pro modes.
+1. [Omega staging release pr-108, 4 December 2026](releases/2026-12-04-pr-108-staging.html): Omega Home's App Centre opens, retries and builds the person's apps; Home opens directly after sign-in; Studio keeps each applied drawing; Purple in every swarm and Omega Create pinned.
+2. [Omega staging release pr-104, 3 December 2026](releases/2026-12-03-pr-104-staging.html): simple mode from sign-in through set-up to Omega Home; Ask continues stopped requests; person reset removes the words everywhere.
+3. [Omega staging release pr-102, 30 November 2026](releases/2026-11-30-pr-102-staging.html): Ask says why Studio cannot take a request; Research uses the local date; Omega Home keeps a person's role and answer style.
+4. [Omega staging release pr-101, 29 November 2026](releases/2026-11-29-pr-101-staging.html): Omega Home sets up a person's swarms and confirms priced tasks; a person's own plans by day; a mind shows things on the person's screen.
+5. [Omega staging release pr-100, 27 November 2026](releases/2026-11-27-staging.html): connector secrets sealed per person, with the key on the host; apps turned on and off by swarm owners.
+6. [Omega staging release pr-98, 26 November 2026](releases/2026-11-26-staging.html): first release of the separate UI service; simple and Pro modes.
