@@ -10,7 +10,7 @@ Each release is one deploy of OmegaHive to staging: the hive and the UI at the v
 
 ## Releases
 
-1. [Omega staging release pr-131, 5 December 2026](releases/2026-12-05-pr-131-staging.html): Omega Create back on staging with its own worker; Studio saves to the hive again; the Ask opens Artifacts and shows a page's question on top; members see only the key controls that are theirs; Simple mode keeps Apps in the App Centre.
+1. [Omega staging release pr-131, 5 December 2026](releases/2026-12-05-pr-131-staging.html): Omega Create deployed again with its own worker; Studio saves to the hive again; the Ask is told where Artifacts is and shows a page's question on top; members see only the key controls that are theirs; Simple mode keeps Apps in the App Centre.
 2. [Omega staging release pr-125, 5 December 2026](releases/2026-12-05-pr-125-staging.html): Studio's Start again and Make's next plan; the Ask hands builds to Create; a person's own key pays where the provider route is empty; Chain Wallet and Shard Observatory added; Purple and Omega Create off staging.
 3. [Omega staging release pr-108, 4 December 2026](releases/2026-12-04-pr-108-staging.html): Omega Home's App Centre opens, retries and builds the person's apps; Home opens directly after sign-in; Studio keeps each applied drawing; Purple in every swarm and Omega Create pinned.
 4. [Omega staging release pr-104, 3 December 2026](releases/2026-12-03-pr-104-staging.html): simple mode from sign-in through set-up to Omega Home; Ask continues stopped requests; person reset removes the words everywhere.
